@@ -1,0 +1,142 @@
+{
+  "users": [
+    {
+      "id": "24725401-5ae1-48ef-9743-28f062d0325f",
+      "email": "it.mariamagalhaes@outlook.com.br",
+      "password_hash": "cb3747c6da90b1088a21d1d5463875ce:89de8041429511e21bd2466fa68fe05ea7f04faeb49c9bdc921c2faf55c5d7a22780f6f1cd41d330bdc3bc92d84ec84cc497bfb0f1c8f1942df2b990d66dc5e1",
+      "verified_at": "2026-12-17T18:01:55.140Z",
+      "verify_hash": null,
+      "verify_expires": null
+    }
+  ],
+  "sessions": [
+    {
+      "token_hash": "65ebeab31cfe43947a60fe5afddddb6012d5e5e982dd3e649175b0bb36d4b56d",
+      "user_id": "24725401-5ae1-48ef-9743-28f062d0325f",
+      "expires_at": "2026-12-24T18:02:18.887Z"
+    }
+  ],
+  "finance": [
+    {
+      "user_id": "24725401-5ae1-48ef-9743-28f062d0325f",
+      "state": {
+        "month": "2027-01",
+        "dark": true,
+        "scenario": false,
+        "records": [
+          {
+            "id": 1,
+            "date": "2027-01-01",
+            "description": "Internet",
+            "installment": "Mensal",
+            "category": "Moradia",
+            "amount": 80,
+            "status": "Pago",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 2,
+            "date": "2027-01-01",
+            "description": "Aluguel",
+            "installment": "Mensal",
+            "category": "Moradia",
+            "amount": 900,
+            "status": "Pago",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 3,
+            "date": "2027-01-01",
+            "description": "Água",
+            "installment": "Mensal",
+            "category": "Moradia",
+            "amount": 70,
+            "status": "Pendente",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 4,
+            "date": "2027-01-01",
+            "description": "Energia",
+            "installment": "Mensal",
+            "category": "Moradia",
+            "amount": 130,
+            "status": "Pendente",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 5,
+            "date": "2027-01-05",
+            "description": "Transporte",
+            "installment": "Mensal",
+            "category": "Transporte",
+            "amount": 220,
+            "status": "Pendente",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 6,
+            "date": "2027-01-05",
+            "description": "Academia",
+            "installment": "Mensal",
+            "category": "Saúde",
+            "amount": 90,
+            "status": "Pago",
+            "kind": "dinheiro"
+          },
+          {
+            "id": 7,
+            "date": "2027-01-01",
+            "description": "Mercado — benefício",
+            "installment": "Mensal",
+            "category": "Mercado",
+            "amount": 650,
+            "status": "Pago",
+            "kind": "benefício"
+          }
+        ],
+        "income": {
+          "salary": 4000,
+          "salaryFrom": "2027-01",
+          "salaryBefore": 4000,
+          "benefits": 650,
+          "homeOffice": 0,
+          "other": 0,
+          "fgts": 0,
+          "partner": 0,
+          "expenseShare": 50
+        },
+        "reserve": {
+          "starting": 0,
+          "contributions": {}
+        },
+        "extras": [],
+        "alloc": {
+          "leisure": 10,
+          "invest": 20,
+          "home": 40,
+          "car": 15,
+          "travel": 15
+        },
+        "goals": {
+          "home": {
+            "target": 60000,
+            "saved": 0,
+            "date": "2028-07"
+          },
+          "car": {
+            "target": 25000,
+            "saved": 0,
+            "date": "2028-12"
+          },
+          "travel": {
+            "target": 5000,
+            "saved": 0,
+            "date": "2027-12"
+          }
+        },
+        "rate": 8
+      }
+    }
+  ]
+}
